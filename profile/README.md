@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://cratehost.in">
-    <img src="./banner.svg" alt="CrateHost — Budget Minecraft, VPS, Discord Bot & Free Lavalink Hosting" width="100%" />
+    <img src="./banner.png" alt="CrateHost — Budget Minecraft, VPS, Discord Bot & Free Lavalink Hosting" width="100%" />
   </a>
 </p>
 
